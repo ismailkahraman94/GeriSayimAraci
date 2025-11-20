@@ -1,0 +1,9 @@
+{
+    "font_size": 120,
+    "dark_mode": true,
+    "always_on_top": false,
+    "sound_volume": 1.0,
+    "enable_tick_sound": true,
+    "auto_start_break": false,
+    "notification_enabled": true
+}

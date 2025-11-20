@@ -1,0 +1,20 @@
+{
+    "total_minutes": 1,
+    "total_pomodoros": 0,
+    "daily": {
+        "2025-10-29": {
+            "minutes": 1,
+            "pomodoros": 0
+        }
+    },
+    "sessions": [
+        {
+            "date": "2025-10-29T21:46:34.101108",
+            "duration": 1,
+            "type": "study",
+            "note": "1 dakika study"
+        }
+    ],
+    "daily_goal_minutes": 120,
+    "daily_goal_pomodoros": 4
+}
